@@ -1,0 +1,25 @@
+{
+  "name": "desk",
+  "version": "1.0.0",
+  "description": "Made for Hack Club Advent day 5, it's full of things related to someone.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hoiby01/desk.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Hoiby01/desk/issues"
+  },
+  "homepage": "https://github.com/Hoiby01/desk#readme",
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
