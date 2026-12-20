@@ -34,9 +34,9 @@ body {
 }
 
 .magnifying-glass {
-    position: aboslute;
-    top: 0;
-    left: 0;
+    position: absolute;
+    top: -10;
+    left: -10;
     width: 100px;
     height: 100px;
     background-color: rgba(173, 216, 230, 0.35);
@@ -47,5 +47,43 @@ body {
 }
 
 .magnifying-glass::after {
-    
+    content: "";
+    position: absolute;
+    top: 80px;
+    left: 70px;
+    width: 12px;
+    height: 80px;
+    background: rgb(77, 39, 4);
+    border-radius: 6px;
+    transform-origin: top center;
+    rotate: -45deg;
+}
+
+.object {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-image: url("Pickle.png");
+    background-size: 80px;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+#banana {
+    top: 480px;
+    left: 40px;
+}
+
+#object-3 {
+    top: 40px;
+    left: 780px;
+}
+#object-4 {
+    top: 480px;
+    left: 780px;
+}
+#pickles {
+    top: 40px;
+    left: 40px;
 }
