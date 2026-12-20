@@ -2,6 +2,7 @@
 const magnifyingGlass = document.querySelector(".magnifying-glass");
 const picklesObject = document.querySelector("#pickles");
 const objects = document.querySelectorAll(".object");
+const stage = document.querySelector(".stage");
 
 //2. Remember where the glass is
 let x = 300;
@@ -34,17 +35,11 @@ document.onkeydown = function (event) {
     for (const object of objects) {
         if (object.offsetLeft === x && object.offsetTop === y) {
             object.classList.add("big");
+            stage.classList.add("open-" + object.id);
         }
         else {
             object.classList.remove("big");
+            stage.classList.remove("open-" + object.id);
         }
     }
-    
-    /*console.log(x, y);
-    if (picklesObject.offsetLeft === x && picklesObject.offsetTop === y) {
-        picklesObject.classList.add("big");
-    }
-    else {
-        picklesObject.classList.remove("big");
-    }*/
 }
