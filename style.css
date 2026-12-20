@@ -20,8 +20,8 @@ body {
 
 .stage {
     position: relative;
-    width: 910;
-    height: 510;
+    width: 910px;
+    height: 510px;
 }
 
 .stage.open-pickles {
@@ -74,8 +74,8 @@ body {
 
 .magnifying-glass {
     position: absolute;
-    top: -10;
-    left: -10;
+    top: -10px;
+    left: -10px;
     width: 100px;
     height: 100px;
     background-color: rgba(173, 216, 230, 0.35);
@@ -102,7 +102,7 @@ body {
     position: absolute;
     width: 79px;
     height: 79px;
-    background-image: url("/Images/crotchet hook.png");
+    background-image: url("./Images/crotchet hook.png");
     background-size: 25px;
     background-repeat: no-repeat;
     background-position: center;
