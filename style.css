@@ -61,13 +61,18 @@ body {
 
 .object {
     position: absolute;
-    width: 80px;
-    height: 80px;
+    width: 79px;
+    height: 79px;
     background-image: url("Pickle.png");
-    background-size: 80px;
+    background-size: 25px;
     background-repeat: no-repeat;
     background-position: center;
+    transition: background-size 0.3s;
 
+}
+
+.object.big {
+    background-size: 70px;
 }
 
 #banana {
